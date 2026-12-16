@@ -32,15 +32,15 @@
 
 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hello, World! I'm Rahul Sahani, a backend-focused engineer who likes the hard part of the stack — APIs, data modeling, and the systems that hold them together.<br/><br/>
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExenZxbDhiYnp6cHNwc3hiMXFvaGtyejY3ZDRneXZrajFmMXF4cDk4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dNgK7Ws7y176U/giphy.gif" width="35"> I work mainly in Python and Node, building REST APIs, caching layers, and AI-powered pipelines — chatbots, embeddings, recommendation models, the logic behind the product rather than the pixels in front of it.<br><br>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExenZxbDhiYnp6cHNwc3hiMXFvaGtyejY3ZDRneXZrajFmMXF4cDk4eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/dNgK7Ws7y176U/giphy.gif" width="35"> I work mainly in Python and Node, building REST APIs, caching layers, and AI-powered pipelines — chatbots, embeddings, recommendation models, the logic behind the product rather than the pixels in front of it.<br><br/>
 
-<img src="https://media4.giphy.com/media/3oKIPtjElfqwMOTbH2/giphy.gif" width="35"> Right now I'm going deep on Java and Spring Boot, and on event-driven architecture — queues, retries, dead-letter handling — the kind of systems that have to be correct, not just functional.<br><br>
+<img src="https://media4.giphy.com/media/3oKIPtjElfqwMOTbH2/giphy.gif" width="35"> Right now I'm going deep on Java and Spring Boot, and on event-driven architecture — queues, retries, dead-letter handling — the kind of systems that have to be correct, not just functional.<br><br/>
 
-<img src="https://media1.giphy.com/media/WR8njYGqKKdZd9Bbs5/giphy.gif" width="35"> When I'm not at the keyboard, you'll usually find me gaming or writing — the same curiosity that pulls me into a good system design also pulls me into a good story.<br><br>
+<img src="https://media1.giphy.com/media/WR8njYGqKKdZd9Bbs5/giphy.gif" width="35"> When I'm not at the keyboard, you'll usually find me gaming or writing — the same curiosity that pulls me into a good system design also pulls me into a good story.<br><br/>
 
-<img src="https://media1.giphy.com/media/nWPLGmsjvdQ4g/giphy.gif" width="35"> I'm currently looking for backend, platform, or AI-systems roles — places where the problem is logic, not layout.<br><br>
+<img src="https://media1.giphy.com/media/nWPLGmsjvdQ4g/giphy.gif" width="35"> I'm currently looking for backend, platform, or AI-systems roles — places where the problem is logic, not layout.<br><br/>
 
-<img src="https://media1.giphy.com/media/ckB9wvcONerp73fvkQ/giphy.gif" width="35"> Always happy to talk shop — reach out if you want to compare notes on APIs, data pipelines, or AI infra.<br><be>
+<img src="https://media1.giphy.com/media/ckB9wvcONerp73fvkQ/giphy.gif" width="35"> Always happy to talk shop — reach out if you want to compare notes on APIs, data pipelines, or AI infra.<br><br/>
 
 ## 🚀 Featured Work
 
@@ -48,11 +48,11 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[RSAHANI](https://github.com/Rahul-Sahani04/gaming-portfolio)** | My Personal Portfolio with lots of thing I added for fun | `Next.js` `Framer Motion` `GSAP` `Tailwind CSS` `Redis` |
+| **[RSAHANI](https://github.com/Rahul-Sahani04/gaming-portfolio)** | My personal portfolio with lots of things I added for fun | `Next.js` `Framer Motion` `GSAP` `Tailwind CSS` `Redis` |
 | **[Beacon](https://github.com/Rahul-Sahani04/beacon)** | Self-hosted, cookie-free web analytics platform — real-time multi-site dashboard, daily-rotating visitor hash (no cookies, no persistent IDs), nightly cron rollups, Python ETL migrating 4,186+ historical events | `Convex` `Next.js` `Tailwind CSS` `Python` |
 | **[Sage-Almanac](https://github.com/Rahul-Sahani04/Sage-Almanac)** | Shared journal-style calendar app for couples — real-time sync, photo-attached journal entries, writing streak tracking, and secure single-use expiring invite tokens | `Next.js 15` `React 19` `Convex` `Clerk` `Tailwind CSS v4` |
-| **[Stellar Conflict](https://github.com/Rahul-Sahani04/Mini-Space-Shooter)** | Retro Like, Space shooter game with object pooling, spatial-partitioned collision detection, and a state-machine game loop (menu/playing/paused/game-over) | `JavaScript` `HTML5 Canvas` `Vite` `Tailwind CSS` |
-| **[mac-sweep](https://github.com/Rahul-Sahani04/mac-sweep)** | macOS junk-cleaner CLI with AI-generated reports | `Python` `CLI` |
+| **[Hasslifi Job](https://github.com/Rahul-Sahani04/hasslifi-job)** | BYOK Chrome extension for job discovery, application tracking, ATS match analysis, LaTeX resume and cover-letter generation, and guarded application-form autofill. Keeps profile data and keys in local browser storage, with no app account or backend. | `JavaScript` `Chrome Extension APIs` `Groq` `NVIDIA NIM` `OpenAI-compatible APIs` |
+| **[Stellar Conflict](https://github.com/Rahul-Sahani04/Mini-Space-Shooter)** | Retro-like space shooter with object pooling, spatial-partitioned collision detection, and a state-machine game loop (menu/playing/paused/game-over) | `JavaScript` `HTML5 Canvas` `Vite` `Tailwind CSS` |
 
 ## 🧰 Tech Stack
 
