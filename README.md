@@ -34,7 +34,7 @@
 
 <img src="https://media1.giphy.com/media/ckB9wvcONerp73fvkQ/giphy.gif" width="35"> Always happy to talk shop — reach out if you want to compare notes on APIs, data pipelines, or AI infra.<br><br/>
 
-## 🚀 Featured Work
+## Featured Work
 
 > A selection of projects spanning interactive experiences, backend systems, AI-powered tooling, and full-stack product development.
 
@@ -46,7 +46,7 @@
 | **[Sage-Almanac](https://github.com/Rahul-Sahani04/Sage-Almanac)** | Shared journal-style calendar app for couples — real-time sync, photo-attached journal entries, writing streak tracking, and secure single-use expiring invite tokens. | `Next.js 15` `React 19` `Convex` `Clerk` `Tailwind CSS v4` |
 | **[Stellar Conflict](https://github.com/Rahul-Sahani04/Mini-Space-Shooter)** | Retro-like space shooter with object pooling, spatial-partitioned collision detection, and a state-machine game loop (menu/playing/paused/game-over). | `JavaScript` `HTML5 Canvas` `Vite` `Tailwind CSS` |
 
-## 🧰 Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -90,7 +90,7 @@
 ![Next.js](https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rahul-Sahani04&theme=midnight-purple&hide_border=false" width="49%" />
