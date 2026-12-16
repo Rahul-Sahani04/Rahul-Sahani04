@@ -6,21 +6,13 @@
 </p>
 
 <p align="center">
-  <a href="mailto:me.rsahani@gmail.com">
-    <img src="https://img.shields.io/badge/Email-me.rsahani@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="mailto:me.rsahani@gmail.com"><img src="https://img.shields.io/badge/Email-me.rsahani@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   &nbsp;
-  <a href="https://linkedin.com/in/rahul1sahani" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://linkedin.com/in/rahul1sahani" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   &nbsp;
-  <a href="https://rsahani.space/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  <a href="https://rsahani.space/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   &nbsp;
-  <a href="https://raw.githubusercontent.com/Rahul-Sahani04/Rahul-Sahani04/main/Rahul_Resume.pdf" download>
-    <img src="https://img.shields.io/badge/Resume-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
-  </a>
+  <a href="https://raw.githubusercontent.com/Rahul-Sahani04/Rahul-Sahani04/main/Rahul_Resume.pdf" download><img src="https://img.shields.io/badge/Resume-blue?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/></a>
 </p>
 
 <p align="center">
@@ -44,15 +36,15 @@
 
 ## 🚀 Featured Work
 
-> A few projects that show how I think. (Live links + READMEs added as each is polished.)
+> A selection of projects spanning interactive experiences, backend systems, AI-powered tooling, and full-stack product development.
 
 | Project | What it is | Stack |
 |---|---|---|
-| **[RSAHANI](https://github.com/Rahul-Sahani04/gaming-portfolio)** | My personal portfolio with lots of things I added for fun | `Next.js` `Framer Motion` `GSAP` `Tailwind CSS` `Redis` |
-| **[Beacon](https://github.com/Rahul-Sahani04/beacon)** | Self-hosted, cookie-free web analytics platform — real-time multi-site dashboard, daily-rotating visitor hash (no cookies, no persistent IDs), nightly cron rollups, Python ETL migrating 4,186+ historical events | `Convex` `Next.js` `Tailwind CSS` `Python` |
-| **[Sage-Almanac](https://github.com/Rahul-Sahani04/Sage-Almanac)** | Shared journal-style calendar app for couples — real-time sync, photo-attached journal entries, writing streak tracking, and secure single-use expiring invite tokens | `Next.js 15` `React 19` `Convex` `Clerk` `Tailwind CSS v4` |
+| **[RSAHANI](https://github.com/Rahul-Sahani04/gaming-portfolio)** | My personal portfolio, built as an interactive experience with motion, visual details, and a playful 3D feel. | `Next.js` `Framer Motion` `GSAP` `Tailwind CSS` `Redis` |
+| **[Beacon](https://github.com/Rahul-Sahani04/beacon)** | Self-hosted, cookie-free web analytics platform — real-time multi-site dashboard, daily-rotating visitor hash (no cookies, no persistent IDs), nightly cron rollups, Python ETL migrating 4,186+ historical events. | `Convex` `Next.js` `Tailwind CSS` `Python` |
 | **[Hasslifi Job](https://github.com/Rahul-Sahani04/hasslifi-job)** | BYOK Chrome extension for job discovery, application tracking, ATS match analysis, LaTeX resume and cover-letter generation, and guarded application-form autofill. Keeps profile data and keys in local browser storage, with no app account or backend. | `JavaScript` `Chrome Extension APIs` `Groq` `NVIDIA NIM` `OpenAI-compatible APIs` |
-| **[Stellar Conflict](https://github.com/Rahul-Sahani04/Mini-Space-Shooter)** | Retro-like space shooter with object pooling, spatial-partitioned collision detection, and a state-machine game loop (menu/playing/paused/game-over) | `JavaScript` `HTML5 Canvas` `Vite` `Tailwind CSS` |
+| **[Sage-Almanac](https://github.com/Rahul-Sahani04/Sage-Almanac)** | Shared journal-style calendar app for couples — real-time sync, photo-attached journal entries, writing streak tracking, and secure single-use expiring invite tokens. | `Next.js 15` `React 19` `Convex` `Clerk` `Tailwind CSS v4` |
+| **[Stellar Conflict](https://github.com/Rahul-Sahani04/Mini-Space-Shooter)** | Retro-like space shooter with object pooling, spatial-partitioned collision detection, and a state-machine game loop (menu/playing/paused/game-over). | `JavaScript` `HTML5 Canvas` `Vite` `Tailwind CSS` |
 
 ## 🧰 Tech Stack
 
