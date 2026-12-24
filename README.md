@@ -17,7 +17,7 @@
 
 <p align="center">
   <i>"Some things are better experienced than read."</i><br/><br/>
-  <code>curl -fsSL rsahani.space/rahul | bash</code>
+  <code>curl -fsSL rsahani.vercel.app/rahul | bash</code>
 </p>
 
 ## About Me:
